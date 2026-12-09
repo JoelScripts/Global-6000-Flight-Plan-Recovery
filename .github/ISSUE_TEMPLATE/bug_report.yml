@@ -1,0 +1,178 @@
+name: Bug report
+description: Report a problem with route generation or loading a plan in the simulator
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for problems with the Global 6000 Flight Plan Recovery utility or loading its `.PLN` into the simulator EFB.
+        Never include passwords, tokens, or account credentials. Remove private information from routes and attachments before submitting.
+
+  - type: input
+    id: utility-version
+    attributes:
+      label: Utility version
+      placeholder: "Example: 0.5.4"
+    validations:
+      required: true
+
+  - type: input
+    id: simulator-version
+    attributes:
+      label: Microsoft Flight Simulator version and build
+      placeholder: "Example: MSFS 2024, build ..."
+    validations:
+      required: true
+
+  - type: input
+    id: aircraft-version
+    attributes:
+      label: iniBuilds Global 6000 version
+      placeholder: "If known"
+    validations:
+      required: false
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+    validations:
+      required: false
+
+  - type: input
+    id: airac-cycle
+    attributes:
+      label: Navigation data or AIRAC cycle
+      description: Leave blank if you do not know it.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: export-mode
+    attributes:
+      label: Export mode
+      options:
+        - Coordinate plan
+        - Named-fix plan
+        - "Not sure"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: sid-star-option
+    attributes:
+      label: SID/STAR option
+      options:
+        - Included
+        - Omitted
+        - "Not sure"
+    validations:
+      required: true
+
+  - type: input
+    id: departure
+    attributes:
+      label: Departure airport and runway
+      placeholder: "Example: LSZH / runway 32"
+    validations:
+      required: false
+
+  - type: input
+    id: destination
+    attributes:
+      label: Destination airport and runway
+      placeholder: "Example: EGCC / runway 05L"
+    validations:
+      required: false
+
+  - type: textarea
+    id: route
+    attributes:
+      label: Route summary
+      description: Remove private details before posting. Do not enter a SimBrief password or account credentials.
+      placeholder: Paste the route string or a shortened description of the route.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: failure-stage
+    attributes:
+      label: Where did it fail?
+      options:
+        - SimBrief route fetch
+        - Route processing or validation in the utility
+        - ".PLN generation"
+        - Import into the simulator EFB Flight Planner
+        - Sending the EFB route to the Global 6000
+        - Global 6000 Import from Sim EFB
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the actions that led to the problem.
+      placeholder: |
+        1. Start with...
+        2. Select...
+        3. Import...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      placeholder: What did you expect to happen?
+    validations:
+      required: false
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      placeholder: What happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: error-message
+    attributes:
+      label: Error message
+      description: Paste the exact message, or write that no message appeared.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: coordinate-mode-result
+    attributes:
+      label: Did the coordinate plan work for this same route?
+      options:
+        - "Yes"
+        - "No"
+        - "Not tested"
+    validations:
+      required: true
+
+  - type: upload
+    id: evidence
+    attributes:
+      label: Attach useful evidence
+      description: You may attach the generated PLN, diagnostic JSON, or screenshots. Remove private information first.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-notes
+    attributes:
+      label: Additional notes
+      description: Mention recent changes or other details that may help reproduce the problem.
+    validations:
+      required: false
+
+
+
+
+
