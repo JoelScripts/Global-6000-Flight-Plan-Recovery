@@ -1,31 +1,36 @@
-Report
+---
+name: Bug report
+about: Report a problem with route generation or loading a plan in the simulator
+title: "[Bug]: "
+---
 
-Please describe an issue with the simulator's flight planning and/or import functionality.
-[BUG]
-Summary
-(Describe what occurred)
-Versions
-Utility:
-Microsoft Flight Simulator version/build:
-Aircraft (iniBuilds Global 6000) version:
-Windows version:
-Navigation database (AIRAC) where known:
-Flight Plan
-Export format: □ Coordinates □ Fix names
-SID/STAR:
-Departure (airport/runway):
-Destination (airport/runway):
-Route (please remove confidential information prior to submitting):
-What failed?
-□ SimBrief route download
-□ Route processing/validating within the utility
-□ .PLN file creation
-□ EFB Flight Planner import within the simulator
-□ EFB to Global 6000 route transfer
-□ Sim EFB to Global 6000 import
-□ Other:
+## Summary
+<!-- What happened? -->
 
-How to Replicate
+## Versions
+- Utility version:
+- Microsoft Flight Simulator version/build:
+- iniBuilds Global 6000 version:
+- Windows version:
+- Navigation data/AIRAC, if known:
+
+## Flight-plan details
+- Export mode: [ ] Coordinate  [ ] Named fix
+- SID/STAR option:
+- Departure airport/runway:
+- Destination airport/runway:
+- Route (remove private details before posting):
+
+## Where did it fail?
+- [ ] SimBrief route fetch
+- [ ] Route processing or validation in the utility
+- [ ] `.PLN` generation
+- [ ] Import into the simulator EFB Flight Planner
+- [ ] Sending the EFB route to the Global 6000
+- [ ] Global 6000 **Import from Sim EFB**
+- [ ] Other:
+
+## Steps to reproduce
 1.
 2.
 3.
@@ -34,13 +39,13 @@ How to Replicate
 
 ## Actual result
 
-Error
-Please provide the precise error message. If no message was displayed, please state this.
+## Error message
+<!-- Paste the exact message, or say “no message shown”. -->
 
-Evidence
-Please include created .PLN and/or diagnostic JSON file(s) and/or screenshots where appropriate.
-Further information
+## Evidence
+<!-- Attach the generated .PLN, diagnostic JSON, or screenshots if useful. -->
 
-Did the coordinates export function successfully for this route? Have there been any recent changes?
+## Additional notes
+<!-- Did the coordinate export work for this route? Did anything change recently? -->
 
-Please ensure that your SimBrief user identification is removed from files if you do not wish this to be made available in public. Always ensure that you never include passwords, tokens etc in submitted information.
+> Remove personal details from attachments before posting. Never include passwords, tokens, or credentials.
