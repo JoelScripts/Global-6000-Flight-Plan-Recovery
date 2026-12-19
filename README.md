@@ -1,65 +1,65 @@
-Global 6000# Global 6000 Flight Plan Recovery
+# Global 6000 Flight Plan Recovery
 
-A tool to create SimBrief flight plans which can be loaded into the iniBuilds Global 6000 aircraft for Microsoft Flight Simulator 2024.
+A tool for creating SimBrief flight plans that can be loaded into the iniBuilds Global 6000 for Microsoft Flight Simulator 2024.
 
-A .PLN file is produced which can then be loaded using the simulators EFB Flight Planner and subsequently imported into the aircrafts Sim EFB – to load the flight plan.
+The tool creates a `.PLN` file. Load it using the simulator’s EFB Flight Planner, then import the plan into the Global 6000 using **Import from Sim EFB**.
 
-Note: This is neither associated with nor supported by Microsoft, iniBuilds or SimBrief.
+> This project is not associated with or supported by Microsoft, iniBuilds, or SimBrief.
 
-Export options
+## Export options
 
-Latitude/longitude
+### Latitude/longitude
 
-Route points are exported using latitude and longitude information.
+Route points are exported with latitude and longitude coordinates.
 
-As noted earlier, a test route (from LSZH to EGCC) was recognised and imported by the simulator EFB for the Global 6000. Waypoint labels such as LL001 may appear in the aircraft’s FMS for these types of points.
+A test route from LSZH to EGCC was recognised and imported by the simulator EFB for the Global 6000. Coordinate waypoints may appear in the aircraft’s FMS with labels such as `LL001`.
 
-Named waypoints
+### Named waypoints
 
-Route points are exported using their names to try to retain the waypoint names defined on charts.
+Route points are exported using their waypoint names, with the aim of retaining the names shown on charts.
 
-However, it has not been verified that this option works. For one test, the simulator did not recognise the flight plan. Performance may also depend on the navigation database installed in the simulator.
+This option is experimental and has not been verified. In one test, the simulator did not recognise the flight plan. Results may depend on the navigation database installed in the simulator.
 
-Using the tool
+## Using the tool
 
-1. Generate a flight plan using SimBrief.
+1. Generate a flight plan in SimBrief.
+2. Enter your SimBrief Pilot ID in the tool and fetch the plan.
+3. Choose an export option and save the `.PLN` file.
+4. In Microsoft Flight Simulator 2024, load the file using the EFB Flight Planner.
+5. In the Global 6000’s Sim EFB, import the simulator’s flight plan.
 
-2. Export the flight plan using this tool to produce a .PLN file.
+Menus may differ between simulator and aircraft versions.
 
-3. In Microsoft Flight Simulator 2024, load the .PLN file using the simulators EFB Flight Planner.
+## Project status and limitations
 
-4. Then use the Global 6000s Sim EFB to import the simulators flight plan.
+The tool:
 
-Menus may differ depending on both aircraft and simulator versions.
+- Generates a flight-plan file for the simulator’s EFB.
+- Does not alter iniBuilds aircraft files.
+- Does not directly control or program the Global 6000’s FMS.
 
-Project
+Named waypoint recognition may depend on the simulator’s navigation database. Import behaviour may also change after simulator, aircraft, or navigation-data updates.
 
-Apart from this README and a standard template for raising issues on GitHub, the source code for this tool is not at present published in this project.
+A separate diagnostic tool was created to compare flight plans before and after import. It has not yet been tested successfully in the simulator. The simulator does not provide a public interface for the built-in planner’s `.PLN` acceptance criteria.
 
-Another tool can compare flight plans prior to and following import of a plan into the sim. However, this has not yet been tested in the simulator. Furthermore, the simulator does not provide a public interface detailing the criteria used to determine whether or not to accept a .PLN file for import.
+The source code for this tool is not currently published in this repository. This repository contains the README and a standard GitHub issue template.
 
-Restrictions
+## Reporting an issue
 
-This tool:
+Use the [GitHub issue tracker](https://github.com/JoelScripts/Global-6000-Flight-Plan-Recovery/issues) and choose **Bug report**.
 
-– generates a flight plan file for use with the simulators EFB
+Where possible, include:
 
-– does NOT alter iniBuilds aircraft files
+- Utility version
+- Simulator version
+- Export option used
+- The step where the problem occurred
+- The exported `.PLN` file and any flight-plan analysis
 
-– does NOT interface with, or automatically programme, the Global 6000s FMS.
-
-Recognition of named waypoints may depend on the simulators installed navigation database. As mentioned, import functionality may also change with new versions of both the simulator and aircraft plus any updated navigation databases.
-
-Report issues
-
-Raise an issue using the ‘Bug report’ option in this project. Provide (where possible):
-
-– Version of this tool – Simulator version – Which export option was used – At which point the procedure had an issue – Both the exported .PLN file and flight plan analysis.
-
-Prior to uploading any files or images, edit them to eliminate any personal or confidential information. Never post passwords, access keys or other login information.
+Remove personal or confidential information from files and screenshots before uploading. Never post passwords, access keys, or other login details.
 
 ## License
 
-MIT. Full details are provided in the LICENSE file.
+MIT. See the [LICENSE](LICENSE) file for details.
 
 © 2026 JoelScripts.
